@@ -1,2 +1,3 @@
 - [侧导航](https://github.com/ora-emotion/ora-wap/wiki/%E4%BE%A7%E5%AF%BC%E8%88%AA)
 - [哈西片段](https://github.com/ora-emotion/ora-wap/wiki/%E5%93%88%E8%A5%BF%E7%89%87%E6%AE%B5)
+- [轮播图](https://github.com/ora-emotion/ora-wap/wiki/%E8%BD%AE%E6%92%AD%E5%9B%BE)
